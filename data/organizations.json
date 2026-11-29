@@ -12478,5 +12478,35 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "d3e9daf0-ba61-4bf1-aa9c-06514f0d9eae",
+    "name": "Bright!Tax",
+    "normalized_name": "bright tax",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "abbd455d-4a16-452c-bfa0-7f93c1663799",
+    "name": "Stäubli",
+    "normalized_name": "staubli",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e4cb29d0-5d6f-443e-a88e-a915b3939d60",
+    "name": "M3USA",
+    "normalized_name": "m3usa",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
