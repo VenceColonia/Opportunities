@@ -12568,5 +12568,85 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "b3201099-d80f-4e91-8328-cb990c353dcb",
+    "name": "BrighterHire",
+    "normalized_name": "brighterhire",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b3c7ed57-8639-4d1e-8a0a-0f32d4362b09",
+    "name": "Ergomed",
+    "normalized_name": "ergomed",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b37e930c-9127-45b3-b310-f54c7e718d7b",
+    "name": "Sibylline Ltd",
+    "normalized_name": "sibylline limited",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "5b76e7df-44f0-4cdd-8dbd-1ed3bf702dfd",
+    "name": "France Visiting Fellowship 2027",
+    "normalized_name": "france visiting fellowship 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "6ce0b5c1-d2e0-4198-8431-73350b63449c",
+    "name": "FAS Wildfire Policy Entrepreneurship Fellowship 2027",
+    "normalized_name": "fas wildfire policy entrepreneurship fellowship 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "6b887a62-999a-4ca5-8075-7c8557288e9d",
+    "name": "ClimaFii Alliance Southeast Asia Program 2027",
+    "normalized_name": "climafii alliance southeast asia program 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e05cf424-e027-4f60-bfd2-6f9705efe13f",
+    "name": "CDC Evaluation Fellowship Program 2027",
+    "normalized_name": "cdc evaluation fellowship program 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "d509a2af-5694-47c0-8366-1145730ba405",
+    "name": "John Snow Labs",
+    "normalized_name": "john snow labs",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
