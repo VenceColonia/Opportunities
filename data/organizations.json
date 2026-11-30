@@ -12648,5 +12648,35 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "65e459da-c5b7-426b-85f6-3f27c895871b",
+    "name": "UNIDIR Graduate Professional Programme 2027",
+    "normalized_name": "unidir graduate professional programme 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b251e45d-b455-454c-beff-3dead5cc03c9",
+    "name": "Sage Impact Entrepreneurship Europe 2027",
+    "normalized_name": "sage impact entrepreneurship europe 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dadab45f-ad5d-474f-988f-08cf8b07416c",
+    "name": "HIV Science 2027 Scholarships",
+    "normalized_name": "hiv science 2027 scholarships",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
