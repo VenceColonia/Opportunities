@@ -12858,5 +12858,225 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "3a2a5bba-8141-4a51-80fc-79bec118718c",
+    "name": "Cadence Solutions",
+    "normalized_name": "cadence solutions",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "ee6fe3dd-7c43-46c2-a197-fc35325387ec",
+    "name": "Galileo",
+    "normalized_name": "galileo",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "01bb1236-3aca-47d9-bca0-c97dc09cf043",
+    "name": "Headlands Research",
+    "normalized_name": "headlands research",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e52b1ea3-6836-49ff-adda-f9a093f2f5b0",
+    "name": "Apex Companies",
+    "normalized_name": "apex companies",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "4b7363f6-4645-4853-801e-7431148639e3",
+    "name": "National Fire Protection Association",
+    "normalized_name": "national fire protection association",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "46dd4ca9-d572-4eb9-85c9-dacd9b449d14",
+    "name": "X/Celerant",
+    "normalized_name": "x celerant",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "f3c75162-cb21-4ab1-9172-cf21722d83d3",
+    "name": "Anthropic",
+    "normalized_name": "anthropic",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "f310b002-adaf-4e1d-9229-ddf1eaf0b5ac",
+    "name": "NCCR Separations Affinity Scholarship Program 2027 in Switzerland",
+    "normalized_name": "nccr separations affinity scholarship program 2027 in switzerland",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "1dc95dd2-de8a-41db-8bc7-7328325ee819",
+    "name": "YLabs Research Lead Ghana 2027",
+    "normalized_name": "ylabs research lead ghana 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "73bde6ab-fc9d-4523-96d6-c556ab42f3f8",
+    "name": "CDC Prevention Effectiveness Fellowship 2027",
+    "normalized_name": "cdc prevention effectiveness fellowship 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "fa143c6e-cf0e-4858-b890-b185c0162d27",
+    "name": "Vital Strategies Consulting Opportunities 2026–2027",
+    "normalized_name": "vital strategies consulting opportunities 2026 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e58cb7d8-7ef7-4c66-919d-f83e42daff65",
+    "name": "OIST Research Internship 2027 in Japan",
+    "normalized_name": "oist research internship 2027 in japan",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "6eec8767-ecc3-4c69-bda5-b04b2ecacd40",
+    "name": "Air Force Science & Technology Fellowship Program (AF STEP) 2027",
+    "normalized_name": "air force science technology fellowship program af step 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "5bc7ecc5-4c28-412f-b483-c008cd1babe4",
+    "name": "develoPPP Ventures 2026",
+    "normalized_name": "developpp ventures 2026",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "a8d55240-6a96-4d67-8dc3-d615ee08c147",
+    "name": "European Central Bank Economist Graduate Programme 2027",
+    "normalized_name": "european central bank economist graduate programme 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "1afac4b2-645f-4caf-8782-a98fb84c3328",
+    "name": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships",
+    "normalized_name": "astrazeneca young health programme 2027 afs youth assembly scholarships",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "01babe4b-2402-414a-a203-c021ce217c7c",
+    "name": "Canada Summer Jobs Program",
+    "normalized_name": "canada summer jobs program",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "c5e06ca6-eec4-4fa0-8ba7-ab03cb9a01a5",
+    "name": "Warner Music Group",
+    "normalized_name": "warner music group",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "89a7c392-4dd5-49c4-b8b7-f0bc77000074",
+    "name": "Anovia",
+    "normalized_name": "anovia",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "0d455ada-3c32-44c9-ad93-5f1cbd179ed5",
+    "name": "Turnitin, LLC",
+    "normalized_name": "turnitin llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b46ee0d6-e244-4d7a-80b2-4d92fce412b3",
+    "name": "Meowtel",
+    "normalized_name": "meowtel",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "1fc6c7cb-b225-4c23-bbbc-e1aa1870e0cb",
+    "name": "Jibble Group",
+    "normalized_name": "jibble group",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
