@@ -3287,5 +3287,18 @@
     "items_needs_review": 76,
     "status": "success",
     "error_log": null
+  },
+  {
+    "id": "d9038177-2051-4be2-9293-2755fa6fca12",
+    "run_type": "scheduled",
+    "started_at": "2026-12-04T07:34:37.644Z",
+    "completed_at": "2026-12-04T07:35:21.606Z",
+    "items_found": 1444,
+    "items_new": 20,
+    "items_updated": 60,
+    "items_duplicate": 0,
+    "items_needs_review": 44,
+    "status": "partial",
+    "error_log": "[Opportunities for Youth (scholarships/fellowships/competitions)] Status code 500"
   }
 ]

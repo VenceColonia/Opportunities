@@ -13418,5 +13418,115 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "7238eb47-21cb-453c-8d55-6dfa73c6c615",
+    "name": "Geospatial Consulting Group International (geocgi)",
+    "normalized_name": "geospatial consulting group international geocgi",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "870596f4-c2b0-486a-a6f0-b9eb6028cb13",
+    "name": "Authenticom",
+    "normalized_name": "authenticom",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "26f99656-fe77-481a-b924-1188a4a2990d",
+    "name": "Avery Dennison",
+    "normalized_name": "avery dennison",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "186f2eae-a51d-4070-a80a-cd2243198d2e",
+    "name": "AECOM",
+    "normalized_name": "aecom",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "050749c6-702c-4492-b24a-a3a0fd7c7b67",
+    "name": "Provision Living",
+    "normalized_name": "provision living",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "a906010a-4b91-4b2c-b148-f602d7214bde",
+    "name": "Onit",
+    "normalized_name": "onit",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "d48e312c-0588-4574-9805-07282ce8d794",
+    "name": "Manara",
+    "normalized_name": "manara",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "bccd8d1f-ad97-46ef-9336-9120798373dd",
+    "name": "Netrix Global",
+    "normalized_name": "netrix global",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "0811801c-889a-4734-861d-314bf9333bb7",
+    "name": "Assignar",
+    "normalized_name": "assignar",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "03844966-9121-47f9-99ec-0508936608d4",
+    "name": "Ruvixx",
+    "normalized_name": "ruvixx",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "98aa55f3-fc3d-4fd9-b26c-1b79d11c1484",
+    "name": "Sonatype",
+    "normalized_name": "sonatype",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
