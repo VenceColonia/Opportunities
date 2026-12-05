@@ -13678,5 +13678,105 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "3244674c-9242-4726-87ba-1647affc5763",
+    "name": "Knowledge Factor Inc",
+    "normalized_name": "knowledge factor incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "9c5e6cb2-73e2-4946-bcb3-ecd8f74e600c",
+    "name": "Pinpoint",
+    "normalized_name": "pinpoint",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "f15a712f-49b7-46a0-bdb4-30d6ae8d1c13",
+    "name": "Veriforce",
+    "normalized_name": "veriforce",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "85f3bdee-556e-4bfd-a91d-916e5d919df8",
+    "name": "Silverback Strategies",
+    "normalized_name": "silverback strategies",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "cf46be9f-5951-4aad-93cb-62b24d300623",
+    "name": "Deepwatch",
+    "normalized_name": "deepwatch",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "9d83fcd2-6d69-4738-a562-d901aa9e5246",
+    "name": "European Solidarity Corps",
+    "normalized_name": "european solidarity corps",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "d6882429-d98e-4ccb-a9b1-b8cfa9101059",
+    "name": "Call for applications (fully funded)",
+    "normalized_name": "call for applications fully funded",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "32e04cc8-2c79-496c-a5c6-583d98684605",
+    "name": "Reveleer",
+    "normalized_name": "reveleer",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e65b6738-8ccc-4cf6-b62f-1082c00a7877",
+    "name": "Climavision",
+    "normalized_name": "climavision",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "852f5c2a-e85f-4396-98e5-d25c8b4a2a85",
+    "name": "BetterNight",
+    "normalized_name": "betternight",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
