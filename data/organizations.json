@@ -13778,5 +13778,95 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "b53a9db9-2ba6-40b8-9972-c8458276d15d",
+    "name": "FinStrat Management",
+    "normalized_name": "finstrat management",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b172e24c-0f93-4fbb-bd6c-1dd1b3c382c1",
+    "name": "Zact Inc.",
+    "normalized_name": "zact incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "f2f0e19d-c9d4-45b2-bae0-dd5810af5c18",
+    "name": "Turner & Townsend",
+    "normalized_name": "turner townsend",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "55cb5be5-a645-4b65-9c63-d31b82a4bd55",
+    "name": "CARTO",
+    "normalized_name": "carto",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "a7b69c1d-1433-463f-b9cc-7888938a7d55",
+    "name": "Data & Society New Futures Fellowship 2027",
+    "normalized_name": "data society new futures fellowship 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "35bfcfe5-2f48-4440-b07a-d8f723bf230e",
+    "name": "Bezos Scholars Program 2027",
+    "normalized_name": "bezos scholars program 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "498f4928-2989-42c4-932a-856509e5f655",
+    "name": "SmartRR Civic Nigeria 2027 Elections Recruitment",
+    "normalized_name": "smartrr civic nigeria 2027 elections recruitment",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "5b511f65-657b-4fcd-83d5-b154280862e4",
+    "name": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027",
+    "normalized_name": "fully funded university of oxford dphil studentship in public policy 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "33238ec5-8dab-401e-b5b3-9428a362bad9",
+    "name": "Smithsonian Science Education Leadership Summit 2027",
+    "normalized_name": "smithsonian science education leadership summit 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
