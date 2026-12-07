@@ -13868,5 +13868,115 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "d0e324a9-9305-4954-998d-01dc848c768e",
+    "name": "24x7 Direct",
+    "normalized_name": "24x7 direct",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "81ce2f60-6ab7-4daa-8270-feeb2d5bcbfe",
+    "name": "RocketAMS",
+    "normalized_name": "rocketams",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "d66f5adf-198d-4048-8d6d-472ff9d2ca58",
+    "name": "Centered Senior Solutions",
+    "normalized_name": "centered senior solutions",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "266b829e-f5cd-4637-b309-5ea56efa4606",
+    "name": "City Detect",
+    "normalized_name": "city detect",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "5718f183-e923-4f4e-bdf9-b6e1bc5d1868",
+    "name": "2027 SCAR INSTANT Fellowship",
+    "normalized_name": "2027 scar instant fellowship",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dd869d16-758c-41ad-a944-4f02dcdfea0c",
+    "name": "Transport for London (TfL) Apprenticeships 2027",
+    "normalized_name": "transport for london tfl apprenticeships 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "ddfc669e-fd7a-4c92-b5be-b570efbd324c",
+    "name": "Erasmus+ Programme Guide 2027",
+    "normalized_name": "erasmus programme guide 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dfcaaa85-1639-4af1-b82b-d9401eaba447",
+    "name": "Cornell University in the USA | Fully Funded Research Fellowship with Global Development Partners",
+    "normalized_name": "cornell university in the usa fully funded research fellowship with global development partners",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "3e46233f-1898-48ea-a167-9726d892e589",
+    "name": "2026 Health System Impact Fellowship",
+    "normalized_name": "2026 health system impact fellowship",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "bdf1f827-fae4-4273-b674-2a30dbcf234c",
+    "name": "Bloomberg Philanthropies Scholarship 2027/28 at LSE",
+    "normalized_name": "bloomberg philanthropies scholarship 2027 28 at lse",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "27900e43-fcef-4991-829e-d773c95308d2",
+    "name": "GovWorx",
+    "normalized_name": "govworx",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
