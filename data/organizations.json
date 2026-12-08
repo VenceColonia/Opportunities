@@ -14178,5 +14178,65 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "d01969f0-ca7e-4535-82d7-667710e4017d",
+    "name": "Dispel",
+    "normalized_name": "dispel",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "014fd347-fe68-48f4-8a2a-c725ed058274",
+    "name": "Offchain Labs",
+    "normalized_name": "offchain labs",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "3cbd3411-02ba-4589-a78a-1460123a7537",
+    "name": "Zip",
+    "normalized_name": "zip",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "8371ce20-5774-4676-b221-1919ea5e3da9",
+    "name": "Noventra Group Europe",
+    "normalized_name": "noventra group europe",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "38da4f3e-0449-4702-af4a-f9c52e32a28f",
+    "name": "CVEDIA",
+    "normalized_name": "cvedia",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "0b3292e0-8626-49c9-9620-a12ab131fab0",
+    "name": "Hitachi Solutions",
+    "normalized_name": "hitachi solutions",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
