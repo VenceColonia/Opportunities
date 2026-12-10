@@ -14528,5 +14528,565 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "48d5c515-da99-4615-9e59-d2c04494ca23",
+    "name": "The Judge Group",
+    "normalized_name": "the judge group",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "3ba67e24-720a-40f2-8880-6f9bf5f4b02e",
+    "name": "Visualutions, Inc.",
+    "normalized_name": "visualutions incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "a916b434-d4bd-4757-b604-6fd28e639b8d",
+    "name": "AEGIS.net, Inc.",
+    "normalized_name": "aegis net incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "f170068d-0d95-45ba-8dea-8ca2a8be5654",
+    "name": "Commercial Realty",
+    "normalized_name": "commercial realty",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b5e54893-a49a-4796-b7a4-a34e7f208130",
+    "name": "Mortgage and Beyond",
+    "normalized_name": "mortgage and beyond",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "02651576-9cc7-4ba3-8e2c-ed13414539bb",
+    "name": "Standard Mortgage Group LLC",
+    "normalized_name": "standard mortgage group llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "99b0a132-aab5-40e1-b1d2-0061af1c7bc6",
+    "name": "Local Maryland Title Company",
+    "normalized_name": "local maryland title company",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dd47339f-a2b9-45da-9398-fa19e2b1a609",
+    "name": "TAMBRIDGE FINANCIAL GROUP LLC",
+    "normalized_name": "tambridge financial group llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "34848279-cde4-46cd-823d-f65fd743b53d",
+    "name": "K2 Security Insurance",
+    "normalized_name": "k2 security insurance",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "65c22100-bfca-4d28-bdc1-1b6859f27089",
+    "name": "WINNER CIRCLE CAPITOL GROUP INC",
+    "normalized_name": "winner circle capitol group incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "a7039c7e-f441-4268-81fd-7fd2b0281a91",
+    "name": "PRO IS Inc",
+    "normalized_name": "pro is incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dd9b8e1f-7b24-4ee1-b882-41fe87f01820",
+    "name": "NAVIX DIAGNOSTIX INC",
+    "normalized_name": "navix diagnostix incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "df1ab03c-6f6d-45f2-a8f0-26cd1f8c451b",
+    "name": "Riverside Payments",
+    "normalized_name": "riverside payments",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dc23ac53-d9b3-4b39-9e57-b88361467cd2",
+    "name": "Globe Life",
+    "normalized_name": "globe life",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "7df0bbb4-f205-475a-9e5c-46862ee7b53c",
+    "name": "SP Data Digital",
+    "normalized_name": "sp data digital",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "77e431b5-58a8-46cd-bff0-c123721c4109",
+    "name": "Workfuel",
+    "normalized_name": "workfuel",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "527d4653-3135-4b75-bd00-3ae141f59930",
+    "name": "AO Globe Life",
+    "normalized_name": "ao globe life",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "55ac11fa-4f4b-421f-bf36-c7972d00d984",
+    "name": "Connection Inc.",
+    "normalized_name": "connection incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "1510e37e-6baa-4637-9fa4-29b79783c5ad",
+    "name": "Snap Dental Lab LLC",
+    "normalized_name": "snap dental lab llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "9743d273-2e43-4199-aa14-b4c2c9b36214",
+    "name": "GENREP LTD",
+    "normalized_name": "genrep limited",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "5b1b5449-28cc-4f9a-b405-fb56c24ea813",
+    "name": "Montreal Life Financial Group Ltd.",
+    "normalized_name": "montreal life financial group limited",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "bb87e2fd-9aa2-43ca-8de3-67d57d8bc9e4",
+    "name": "Sellfire",
+    "normalized_name": "sellfire",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "2739b656-1268-4b2d-8e80-9e928d55d3f8",
+    "name": "SENORIA SENIOR HEALTH & LIVING INC.",
+    "normalized_name": "senoria senior health living incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "bbb01069-9784-4215-b8b8-796c37d497e7",
+    "name": "Tecqify Solutions Inc.",
+    "normalized_name": "tecqify solutions incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "72de21da-c1e1-402e-97a6-e4175e9bcf47",
+    "name": "ISCO Industries",
+    "normalized_name": "isco industries",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "77395f2a-ddcc-4242-8543-2b9bbf5d9ca7",
+    "name": "theITSC",
+    "normalized_name": "theitsc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "5593a804-20ea-41b2-9969-3cb7946ff89f",
+    "name": "MonAlisa Agency",
+    "normalized_name": "monalisa agency",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "1975ab07-6ada-4cdd-9876-4f9e9a3838b0",
+    "name": "Aspire IT Systems LLC",
+    "normalized_name": "aspire it systems llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "40f926ba-c2f0-4dca-8b49-56f058481065",
+    "name": "Remote Techs Inc",
+    "normalized_name": "remote techs incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "d81bac9a-06d5-41db-878e-d2b1ea7475af",
+    "name": "Z-EV Corporation",
+    "normalized_name": "z ev corporation",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "ab69775f-bcaf-4560-9d24-d501052f3d3c",
+    "name": "D'Vines Services",
+    "normalized_name": "d vines services",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "179ce2ba-51ec-48fd-a935-f87cf81775e6",
+    "name": "Pleebr Llc",
+    "normalized_name": "pleebr llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "37204608-8809-4aca-809d-e26edbe6c741",
+    "name": "Apollotek International Inc",
+    "normalized_name": "apollotek international incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "086d746b-c1dd-4b37-9305-28c4d8287821",
+    "name": "Hello Insurance Pro",
+    "normalized_name": "hello insurance pro",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "27050d4b-fc59-4986-9c1f-941a946a80e4",
+    "name": "Sleepez Management Services Incorpo",
+    "normalized_name": "sleepez management services incorpo",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "91bdc4a7-4b76-4a89-afa4-44e05ce34757",
+    "name": "Milliken & Michaels Inc",
+    "normalized_name": "milliken michaels incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b4884d94-72f7-470b-991f-f8424fe7fb24",
+    "name": "CAPSTONE IMAGING",
+    "normalized_name": "capstone imaging",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dd9f0929-3b28-4bc6-bbef-5af91879e996",
+    "name": "Exotic Car Trader",
+    "normalized_name": "exotic car trader",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e1ea0ddb-9c04-46fd-b1cf-4eadf9fffbfe",
+    "name": "Joseph's Financial",
+    "normalized_name": "joseph s financial",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "ce6b18cd-5043-46ae-80c0-50d0c8ec5eed",
+    "name": "Gotham Outsourcing, Inc.",
+    "normalized_name": "gotham outsourcing incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "4ee3369d-dfb7-4520-a216-0fc9735b2253",
+    "name": "FIVE RINGS FINANCIAL",
+    "normalized_name": "five rings financial",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "2de4b122-f5bb-4457-83b2-ea4898162347",
+    "name": "Adam Katz Agency",
+    "normalized_name": "adam katz agency",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "4e769109-59be-471c-a433-b1fccfe48958",
+    "name": "Navigate Power & Verde Solutions",
+    "normalized_name": "navigate power verde solutions",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "41832564-fb09-49de-b744-186a4ff27ea1",
+    "name": "Extra Touch Insurance",
+    "normalized_name": "extra touch insurance",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "92f0f11d-b1c6-4dce-a091-31d70d232b0c",
+    "name": "TransPerfect",
+    "normalized_name": "transperfect",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "8cb1d283-e951-4d08-b8ca-02e91069fe06",
+    "name": "Third Youth Human Rights Challenge 2026",
+    "normalized_name": "third youth human rights challenge 2026",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "fbe9659a-1d50-48a7-ba68-c1bc3d596370",
+    "name": "SparkUp Initiative Fellowship 2027",
+    "normalized_name": "sparkup initiative fellowship 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "c4eab3f5-7beb-4176-aafb-7f6c971ec8ec",
+    "name": "AWS Associate Certification Programme in Ghana",
+    "normalized_name": "aws associate certification programme in ghana",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "53d6f907-2716-4aef-874c-015519c9c3e0",
+    "name": "TechLeaders 2027",
+    "normalized_name": "techleaders 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "dd999a78-c876-46dc-b76d-2adc85350b12",
+    "name": "Pfizer 2027 Degree Apprenticeships in the UK",
+    "normalized_name": "pfizer 2027 degree apprenticeships in the uk",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "c8d95fe7-c1e1-4ca6-98fd-632066b77688",
+    "name": "The Guardian Mid-Career Fellowships 2027",
+    "normalized_name": "the guardian mid career fellowships 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b83fd2c2-253e-476c-a1ee-fb5435bfdd71",
+    "name": "UNHCR Ethiopia Internship 2026",
+    "normalized_name": "unhcr ethiopia internship 2026",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "c91fe085-2838-458b-a3f2-8e28af43c59a",
+    "name": "Claude Ake Visiting Chair 2027 in Sweden",
+    "normalized_name": "claude ake visiting chair 2027 in sweden",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "cb59abc6-adeb-47a8-8790-feb8240d01f5",
+    "name": "World Economic Forum Associate, AI Innovation Job 2026",
+    "normalized_name": "world economic forum associate ai innovation job 2026",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e593fda7-d6c8-43d9-8767-544326efcdbd",
+    "name": "Amazon Software Development Engineer Intern – Summer 2027",
+    "normalized_name": "amazon software development engineer intern summer 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "4e34b0cd-2044-4773-9e90-e4da6edb6b56",
+    "name": "Spotter",
+    "normalized_name": "spotter",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
