@@ -15418,5 +15418,55 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "ff3f8200-82c7-4d56-a9c7-cd0ebcdf1e78",
+    "name": "Blackpoint Cyber",
+    "normalized_name": "blackpoint cyber",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "ff6b4e5a-11fe-47bb-9d26-6243a96ff254",
+    "name": "Thermo Fisher Scientific",
+    "normalized_name": "thermo fisher scientific",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "728a8784-a557-4a8f-ac74-19b568a5e660",
+    "name": "Mayo Clinic",
+    "normalized_name": "mayo clinic",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "c8890919-60dc-4010-a866-b3b691d2eb4d",
+    "name": "New Frontier Immigration Law",
+    "normalized_name": "new frontier immigration law",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b01fe81a-bc58-46b5-9e88-b6857720dd2a",
+    "name": "Global Fund for Children (GFC) Opens USD $40,000 Research Consultancy",
+    "normalized_name": "global fund for children gfc opens usd 40 000 research consultancy",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
