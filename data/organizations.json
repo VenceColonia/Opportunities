@@ -15468,5 +15468,35 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "7cc37e29-1bd0-426b-a7cc-6dd42ed90423",
+    "name": "Securitas Security Services",
+    "normalized_name": "securitas security services",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "e1ec7b06-3627-4291-80b5-138b9139bc61",
+    "name": "The Public Interest Fellowship (TPIF) 2026–2027",
+    "normalized_name": "the public interest fellowship tpif 2026 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "af9fe922-af2c-4df1-abe5-9572e94d3f41",
+    "name": "Town & Country Dist., Inc.",
+    "normalized_name": "town country dist incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
