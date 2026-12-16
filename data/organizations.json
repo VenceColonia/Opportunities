@@ -15988,5 +15988,55 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "5f0dadfb-22e1-451d-b7bf-7d63b5294587",
+    "name": "Acera",
+    "normalized_name": "acera",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "5d01f1a3-0133-4b69-9892-2fe49bcf9841",
+    "name": "Berkshire Hathaway Direct Insurance Company",
+    "normalized_name": "berkshire hathaway direct insurance company",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "9e65e18c-c8a6-4135-ad0d-464c3b4dd0dc",
+    "name": "Vancity",
+    "normalized_name": "vancity",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "f2d00eb3-38d9-4258-9a0d-6a41e3b035a1",
+    "name": "TripleTen",
+    "normalized_name": "tripleten",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "9ef5da3a-a452-4df5-8373-75f4c6a4a272",
+    "name": "Syneos Health",
+    "normalized_name": "syneos health",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
