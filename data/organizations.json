@@ -16288,5 +16288,35 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "1f5dc931-9983-42aa-aa6e-2577bdb625a1",
+    "name": "Think Ahead",
+    "normalized_name": "think ahead",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "49e39e06-0cca-4de2-aff4-30e1e9e215d7",
+    "name": "zimperium",
+    "normalized_name": "zimperium",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b2d2f374-b1e4-40ad-9972-f0610496b9f8",
+    "name": "Canary Technologies",
+    "normalized_name": "canary technologies",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
