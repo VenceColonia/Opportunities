@@ -3794,5 +3794,18 @@
     "items_needs_review": 10,
     "status": "partial",
     "error_log": "[Opportunities for Youth (scholarships/fellowships/competitions)] Status code 403"
+  },
+  {
+    "id": "e02be5a3-db14-4a85-a1f2-6f4bb4d505b8",
+    "run_type": "scheduled",
+    "started_at": "2026-12-22T22:47:28.359Z",
+    "completed_at": "2026-12-22T22:48:16.184Z",
+    "items_found": 1332,
+    "items_new": 12,
+    "items_updated": 58,
+    "items_duplicate": 0,
+    "items_needs_review": 20,
+    "status": "success",
+    "error_log": null
   }
 ]
