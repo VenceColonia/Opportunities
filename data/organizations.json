@@ -16918,5 +16918,35 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "e12daf5a-f961-4101-af48-55e5f8e37dde",
+    "name": "iFIT",
+    "normalized_name": "ifit",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b46631f2-96b8-4db4-aad2-09b69ea37759",
+    "name": "Obsidian X Ventures Inc",
+    "normalized_name": "obsidian x ventures incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "6a30e8a0-d72f-495f-9231-dccf7fd3b9fc",
+    "name": "RR Digital",
+    "normalized_name": "rr digital",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
