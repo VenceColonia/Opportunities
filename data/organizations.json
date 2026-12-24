@@ -17348,5 +17348,35 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "25e22b82-9784-43f6-a667-51106750e3a7",
+    "name": "ACCOUNTING & ADVISORY SERVICES PA",
+    "normalized_name": "accounting advisory services pa",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "d2dede92-0a89-439b-8a5c-9a3e98599a97",
+    "name": "Fortuity",
+    "normalized_name": "fortuity",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "9f92acae-2215-4bf8-88e1-10fa9b42822a",
+    "name": "Blue Lake Government Services LLC",
+    "normalized_name": "blue lake government services llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
