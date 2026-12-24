@@ -17408,5 +17408,55 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "3243e75c-569e-44f8-8727-30ef632bcade",
+    "name": "Chief Rebel",
+    "normalized_name": "chief rebel",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b993b3b8-28c3-42e3-92a8-1f4365309a67",
+    "name": "Vendavo",
+    "normalized_name": "vendavo",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "568f59cf-8d58-483d-b0ff-9fdc62d8e70c",
+    "name": "UNU-IAS Scholarships 2027 in Japan",
+    "normalized_name": "unu ias scholarships 2027 in japan",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "951d9954-e4ee-4a3e-a00c-3bad5f2bd9d1",
+    "name": "BlueDot Impact Deep Field Fellowship 2027 in the USA",
+    "normalized_name": "bluedot impact deep field fellowship 2027 in the usa",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "c8911b67-b064-49b0-9009-12b9d3e593b4",
+    "name": "Quaker United Nations Summer School 2027 in Switzerland",
+    "normalized_name": "quaker united nations summer school 2027 in switzerland",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
