@@ -17498,5 +17498,25 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "96e71530-8c7f-4796-a0c8-9bd888c1726d",
+    "name": "Stellar",
+    "normalized_name": "stellar",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "657b8a77-138b-4d9d-a830-02013317fecf",
+    "name": "Lane Madsen - State Farm Agent",
+    "normalized_name": "lane madsen state farm agent",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
