@@ -17898,5 +17898,75 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "2ed8a345-b98b-4a26-932e-8cdbb8b7f72d",
+    "name": "Tax Alchemy",
+    "normalized_name": "tax alchemy",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "0181b293-6e02-4493-8579-0ab7f1522922",
+    "name": "Elite Tax Solutions",
+    "normalized_name": "elite tax solutions",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "68175bf6-5817-4d27-aafd-a57f2592caba",
+    "name": "Community Sports Partners",
+    "normalized_name": "community sports partners",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "364d6a75-ee4a-4198-9555-eaeb26022239",
+    "name": "PRISM AI Safety Research Fellowship 2027",
+    "normalized_name": "prism ai safety research fellowship 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "2dd23c09-e154-4713-b4cd-4944cdd59509",
+    "name": "Eisenhower Fellowships 2027–2028",
+    "normalized_name": "eisenhower fellowships 2027 2028",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b7409532-cb7e-4a62-81b8-e1b46b4fb704",
+    "name": "Istituto Svizzero Residencies 2027/2028",
+    "normalized_name": "istituto svizzero residencies 2027 2028",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "38db56b3-8bf9-4ca3-9807-9d26140228a1",
+    "name": "the European University Institute (EUI) – 10-Month Residential Fellowship in Florence, Italy (Fully Funded, Open to All Nationalities)",
+    "normalized_name": "the european university institute eui 10 month residential fellowship in florence italy fully funded open to all nationalities",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]

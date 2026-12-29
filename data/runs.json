@@ -4041,5 +4041,18 @@
     "items_needs_review": 7,
     "status": "success",
     "error_log": null
+  },
+  {
+    "id": "c7c85cdb-9215-4ec0-b1c8-fa4f28a9cb34",
+    "run_type": "scheduled",
+    "started_at": "2026-12-29T14:39:12.082Z",
+    "completed_at": "2026-12-29T14:39:39.724Z",
+    "items_found": 1106,
+    "items_new": 9,
+    "items_updated": 44,
+    "items_duplicate": 0,
+    "items_needs_review": 4,
+    "status": "success",
+    "error_log": null
   }
 ]
