@@ -18018,5 +18018,45 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "e4c5857b-99ed-42d3-b8f4-25efdf4638a2",
+    "name": "F6 Data Solutions",
+    "normalized_name": "f6 data solutions",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "49ef256c-ed55-4e46-b6c1-fbde0d33b81f",
+    "name": "Dashi Rivers LLC",
+    "normalized_name": "dashi rivers llc",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "ce3cfb98-472a-4398-9029-c17c95679234",
+    "name": "WarrCloud",
+    "normalized_name": "warrcloud",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "cde3be25-6e19-4e31-b675-9d805344e6c8",
+    "name": "Baesman Group, Inc.",
+    "normalized_name": "baesman group incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
