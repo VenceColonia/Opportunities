@@ -4171,5 +4171,18 @@
     "items_needs_review": 0,
     "status": "success",
     "error_log": null
+  },
+  {
+    "id": "92eabbee-63bd-4654-8a81-db4066b0d86a",
+    "run_type": "scheduled",
+    "started_at": "2027-01-01T23:18:35.496Z",
+    "completed_at": "2027-01-01T23:19:01.351Z",
+    "items_found": 999,
+    "items_new": 1,
+    "items_updated": 37,
+    "items_duplicate": 0,
+    "items_needs_review": 5,
+    "status": "success",
+    "error_log": null
   }
 ]

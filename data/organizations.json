@@ -18558,5 +18558,55 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "df2bc7ca-4df2-479b-881f-ddaecfe16161",
+    "name": "Lakeshore Talent",
+    "normalized_name": "lakeshore talent",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "b638b2c3-fefc-4457-80d2-9bde4b4a46f3",
+    "name": "Holiday Inn Club Vacations",
+    "normalized_name": "holiday inn club vacations",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "ab2e29c2-8a68-4b04-acf7-2b2cd8592575",
+    "name": "Federal Employee Service Association",
+    "normalized_name": "federal employee service association",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "670c21ff-5d7d-4205-a439-f0a138094764",
+    "name": "Dukal Corporation",
+    "normalized_name": "dukal corporation",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "77536256-1b15-48ce-b7c9-d9e0a8f97c0c",
+    "name": "UNFPA Social Media Specialist Consultancy 2027",
+    "normalized_name": "unfpa social media specialist consultancy 2027",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
