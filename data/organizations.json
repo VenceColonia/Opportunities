@@ -18518,5 +18518,25 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "33fe080c-fb84-4c2b-86ff-674b5384e500",
+    "name": "Clients Blackbox, Inc.",
+    "normalized_name": "clients blackbox incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "057460e1-c20b-4370-a891-0b7a239bf135",
+    "name": "Baldy Center Fellowship 2027–2028 in the USA",
+    "normalized_name": "baldy center fellowship 2027 2028 in the usa",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
