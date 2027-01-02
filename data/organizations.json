@@ -18608,5 +18608,25 @@
     "logo_url": null,
     "description": null,
     "reputation_tier": "unknown"
+  },
+  {
+    "id": "22280338-92e7-49bf-894a-23b3985b4eef",
+    "name": "Dr. Dobias Healing Solutions Inc.",
+    "normalized_name": "dr dobias healing solutions incorporated",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
+  },
+  {
+    "id": "50d0c8e9-283b-479c-8258-3c5e34fcd283",
+    "name": "DEPLOY",
+    "normalized_name": "deploy",
+    "industry": null,
+    "website": null,
+    "logo_url": null,
+    "description": null,
+    "reputation_tier": "unknown"
   }
 ]
